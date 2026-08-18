@@ -28,3 +28,8 @@ The FIFO was verified using a Verilog testbench in Vivado. Read and write operat
 
 ## Result
 The simulation results confirm the correct functionality of the FIFO for read, write, full, and empty operations.
+## Simulation Waveform
+
+The FIFO design was functionally verified using Vivado behavioral simulation.
+
+![FIFO Simulation Waveform](fifo_waveform.png.png)
